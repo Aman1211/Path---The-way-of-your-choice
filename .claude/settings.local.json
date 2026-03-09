@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(which npx && npx expo --version 2>/dev/null || echo \"Expo CLI not found, will install\")",
+      "Bash(cd \"/Users/amansharma/Path the game\" && npx create-next-app@latest PathGame --typescript --tailwind --eslint --app --src-dir --no-import-alias --use-npm 2>&1)",
+      "Bash(cd \"/Users/amansharma/Path the game\" && npx create-next-app@latest path-game --typescript --tailwind --eslint --app --src-dir --no-import-alias --use-npm 2>&1)",
+      "Bash(cd \"/Users/amansharma/Path the game\" && echo \"no\" | npx create-next-app@latest path-game --typescript --tailwind --eslint --app --src-dir --no-import-alias --use-npm --turbopack 2>&1)"
+    ]
+  }
+}
